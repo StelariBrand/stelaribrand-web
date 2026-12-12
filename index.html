@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stelari Brand | Agencia de Marketing & Branding Nupcial</title>
+  <meta name="description" content="Agencia de marketing digital, branding y estrategia especializada en proveedores del sector bodas. Elevamos marcas nupciales con un enfoque personalizado, creativo y orientado a resultados." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Configuración personalizada de Tailwind con la paleta estricta de Stelari Brand -->
+  <script>
+    tailwind.config = {
+      future: { hoverOnlyWhenSupported: true },
+      theme: {
+        extend: {
+          colors: {
+            olive: {
+              DEFAULT: '#454D32',
+              dark: '#363D27',
+              light: '#576140',
+            },
+            cream: {
+              DEFAULT: '#E9E9DA',
+              light: '#F3F3E8',
+              dark: '#DFDFCC',
+            },
+            champagne: {
+              DEFAULT: '#E5D49B',
+              light: '#EFE2B6',
+              dark: '#D4BE7A',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'editorial': '0 20px 50px -15px rgba(69, 77, 50, 0.12)',
+            'gold-glow': '0 10px 30px -5px rgba(229, 212, 155, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #E9E9DA;
+      color: #454D32;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .paper-texture {
+      background-image: radial-gradient(rgba(69, 77, 50, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .editorial-arch {
+      border-radius: 220px 220px 0 0;
+    }
+
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 1px;
+      bottom: -4px;
+      left: 0;
+      background-color: #E5D49B;
+      transition: width 0.35s ease;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #E9E9DA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #454D32;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #363D27;
+    }
+
+    /* ===== AJUSTES SOLO MÓVIL (no afectan a escritorio) ===== */
+    html { scroll-padding-top: 5rem; }          /* los anclas no quedan tapados por el menú fijo */
+
+    @media (max-width: 767px) {
+      html { -webkit-text-size-adjust: 100%; }
+
+      /* Menú desplegable: si no cabe en pantalla, se puede desplazar */
+      #mobile-menu { max-height: calc(100vh - 5rem); max-height: calc(100dvh - 5rem); overflow-y: auto; }
+      #mobile-menu .mobile-nav-link { padding-top: .6rem; padding-bottom: .6rem; }
+
+      /* iOS hace zoom al enfocar campos con letra < 16px */
+      #contact-form input,
+      #contact-form select,
+      #contact-form textarea { font-size: 16px !important; }
+
+      /* Botones de filtro más cómodos para el dedo */
+      .filter-btn { min-height: 42px; }
+
+      /* Enlaces del pie con zona táctil mayor */
+      footer ul a { display: inline-block; padding: .3rem 0; }
+    }
+
+    @media (max-width: 639px) {
+      /* Etiqueta del hero: que quepa en una línea */
+      .m-tag { letter-spacing: .12em !important; }
+
+      /* Botón del formulario: que el texto no se parta feo */
+      .m-submit { padding-left: 1.25rem !important; padding-right: 1.25rem !important; letter-spacing: .1em !important; }
+    }
+
+    @media (max-width: 380px) {
+      .m-tag { letter-spacing: .06em !important; font-size: 10px !important; }
+    }
+  </style>
+</head>
+<body class="paper-texture antialiased selection:bg-[#454D32] selection:text-[#E9E9DA]">
+
+  <header id="navbar" class="sticky top-0 z-50 transition-all duration-300 bg-[#454D32] border-b border-[#E5D49B]/30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex justify-between items-center h-20 md:h-24">
+        
+        <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none" aria-label="Stelari Brand Inicio">
+          <div class="w-11 h-11 md:w-12 md:h-12 rounded-xl bg-[#E9E9DA] overflow-hidden flex items-center justify-center shadow-sm">
+            <img src="data:image/webp;base64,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" alt="Logo Stelari Brand" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-xl md:text-2xl font-semibold tracking-[0.16em] text-[#E9E9DA] uppercase leading-none">
+              Stelari
+            </span>
+            <span class="text-[10px] tracking-[0.36em] text-[#E5D49B] uppercase mt-1 font-medium">
+              Brand
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-9">
+          <a href="#inicio" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] transition-colors">Inicio</a>
+          <a href="#esencia" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] transition-colors">Esencia</a>
+          <a href="#servicios" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] transition-colors">Servicios</a>
+        </nav>
+
+        <div class="hidden md:flex items-center">
+          <a href="https://wa.me/34615131589?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20marketing%20para%20bodas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#E5D49B] text-[#454D32] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#EFE2B6] transition-all duration-300 shadow-gold-glow">
+            <span>Hablemos</span>
+            <svg class="w-3.5 h-3.5 text-[#454D32]" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+            </svg>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-[#E9E9DA] hover:bg-[#E9E9DA]/10 focus:outline-none transition-colors" aria-label="Abrir menú">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h16M4 17h10" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-[#454D32] border-t border-[#E5D49B]/20 px-6 pt-5 pb-8 space-y-5 shadow-editorial">
+      <div class="flex flex-col space-y-4">
+        <a href="#inicio" class="mobile-nav-link text-sm uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] py-1">Inicio</a>
+        <a href="#esencia" class="mobile-nav-link text-sm uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] py-1">Esencia</a>
+        <a href="#servicios" class="mobile-nav-link text-sm uppercase tracking-[0.18em] font-medium text-[#E9E9DA] hover:text-[#E5D49B] py-1">Servicios</a>
+      </div>
+      <div class="pt-4 border-t border-[#E9E9DA]/15">
+        <a href="https://wa.me/34615131589?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20marketing%20para%20bodas." target="_blank" rel="noopener noreferrer" class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3.5 rounded-full bg-[#E5D49B] text-[#454D32] text-xs uppercase tracking-[0.18em] font-semibold">
+          <span>Hablemos</span>
+          <svg class="w-3.5 h-3.5 text-[#454D32]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="relative bg-[#E9E9DA] paper-texture text-[#454D32] pt-10 pb-20 md:pt-16 md:pb-28 lg:pt-20 lg:pb-32 overflow-hidden border-b border-[#454D32]/12">
+
+      <!-- Elementos decorativos sutiles de fondo -->
+
+      <div class="absolute top-12 right-0 w-72 h-72 md:w-96 md:h-96 rounded-full bg-[#E5D49B]/35 blur-3xl pointer-events-none"></div>
+
+      <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-[#454D32]/5 blur-3xl pointer-events-none"></div>
+
+
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+
+
+          <!-- Columna Izquierda: Narrativa Editorial -->
+
+          <div class="lg:col-span-7 space-y-7 text-center lg:text-left reveal active">
+
+            <!-- Etiqueta Superior -->
+
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/20 shadow-sm">
+
+              <svg class="w-3.5 h-3.5 text-[#454D32]" viewBox="0 0 24 24" fill="currentColor">
+
+                <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+
+              </svg>
+
+              <span class="m-tag text-[11px] sm:text-xs uppercase tracking-[0.24em] font-semibold text-[#454D32]">
+
+                Marketing especializado para bodas
+
+              </span>
+
+            </div>
+
+
+
+            <!-- Titular Principal -->
+
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] font-normal text-[#454D32] leading-[1.08] tracking-tight">
+
+              Detrás de grandes marcas, hay grandes <span class="italic font-medium text-[#454D32] relative inline-block">
+
+               estrategias
+
+                <span class="absolute bottom-1 left-0 w-full h-[2px] bg-[#E5D49B]"></span>
+
+              </span>.
+
+            </h1>
+
+
+
+            <!-- Subtítulo / Propuesta de Valor -->
+
+            <p class="text-base sm:text-lg text-[#454D32]/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+
+              Pensamos contigo, damos forma a tus ideas y trabajamos como tu equipo de marketing para que tu marca llegue a más parejas. Estrategia, creatividad y comunicación con un único objetivo: que te elijan.
+
+            </p>
+
+
+
+            <!-- Botones de Acción (CTAs) -->
+
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+
+              <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#454D32] text-[#E9E9DA] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#363D27] transition-all duration-300 shadow-editorial">
+
+                <span>Impulsar mi marca</span>
+
+                <svg class="w-4 h-4 text-[#E5D49B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+
+                </svg>
+
+              </a>
+
+              <a href="#servicios" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#E5D49B]/55 text-[#454D32] border border-[#454D32]/25 text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#E5D49B] transition-all duration-300">
+
+                <span>Explorar servicios</span>
+
+              </a>
+
+            </div>
+
+
+
+            <!-- Sectores Nupciales con los que trabajamos -->
+
+            <div class="pt-6 border-t border-[#454D32]/15">
+
+              <p class="text-[11px] uppercase tracking-[0.2em] text-[#454D32]/70 font-medium mb-3">Especialistas en proveedores del sector bodas</p>
+
+              <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 text-xs text-[#454D32]">
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Wedding Planners</span>
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Haciendas</span>
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Catering</span>
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Fotografía & Video</span>
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Diseñadores</span>
+
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Floristerías</span>
+
+<span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Decoración</span>
+
+<span class="px-3.5 py-1.5 rounded-full bg-[#F3F3E8] border border-[#454D32]/15">Papelería</span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- Columna Derecha: Composición Visual Editorial en Arco Verde Oliva Profundo (#454D32) -->
+
+          <div class="lg:col-span-5 relative flex justify-center reveal active">
+
+            <div class="relative w-full max-w-md">
+
+
+
+              <!-- Marco de Arco Editorial en Verde Oliva Profundo (#454D32) sobre fondo Crema Marfil -->
+
+              <div class="editorial-arch bg-[#454D32] p-6 sm:p-8 text-[#E9E9DA] shadow-editorial relative overflow-hidden border border-[#E5D49B]/40">
+
+                <!-- Patrón sutil interior -->
+
+                <div class="border border-[#E5D49B]/30 editorial-arch p-6 sm:p-8 flex flex-col items-center text-center space-y-6">
+
+
+
+                  <!-- Destello Dorado Superior -->
+
+                  <svg class="w-6 h-6 text-[#E5D49B]" viewBox="0 0 24 24" fill="currentColor">
+
+                    <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+
+                  </svg>
+
+
+
+                  <!-- Logotipo S oficial proporcionado, sin recuadro -->
+                  <img src="data:image/png;base64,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" alt="S de Stelari" class="h-24 sm:h-28 w-auto object-contain" />
+
+                  <div class="space-y-2">
+
+                    <p class="text-[11px] uppercase tracking-[0.28em] text-[#E5D49B] font-semibold">Nuestra filosofía</p>
+
+                    <h2 class="font-serif text-2xl sm:text-3xl italic text-[#E9E9DA] leading-snug">
+
+                      "No somos una agencia. Somos tu equipo de marketing"
+
+                    </h2>
+
+                  </div>
+
+
+
+                  <p class="text-xs sm:text-sm text-[#E9E9DA]/80 font-light leading-relaxed">
+
+                    Nos convertimos en una extensión de tu equipo. Conocemos tu marca, entendemos tus objetivos y trabajamos a tu lado para dar sentido a cada decisión y estrategia.
+
+                  </p>
+
+
+
+                  <!-- Métricas / Pilares Visuales -->
+
+                  <div class="w-full pt-4 border-t border-[#E9E9DA]/15 grid grid-cols-3 gap-2 text-center">
+
+                    <div>
+
+                      <span class="block font-serif text-xl sm:text-2xl text-[#E5D49B] font-semibold">01</span>
+
+                      <span class="text-[10px] uppercase tracking-wider text-[#E9E9DA]/75">Hablamos</span>
+
+                    </div>
+
+                    <div class="border-x border-[#E9E9DA]/15">
+
+                      <span class="block font-serif text-xl sm:text-2xl text-[#E5D49B] font-semibold">02</span>
+
+                      <span class="text-[10px] uppercase tracking-wider text-[#E9E9DA]/75">Pensamos</span>
+
+                    </div>
+
+                    <div>
+
+                      <span class="block font-serif text-xl sm:text-2xl text-[#E5D49B] font-semibold">03</span>
+
+                      <span class="text-[10px] uppercase tracking-wider text-[#E9E9DA]/75">Creamos</span>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+
+         
+
+
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="esencia" class="py-20 md:py-28 bg-[#E9E9DA] text-[#454D32] relative overflow-hidden">
+
+      <!-- Líneas sutiles de acento -->
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
+
+
+
+        <div class="max-w-4xl mx-auto text-center space-y-6 reveal">
+
+          <div class="inline-flex items-center gap-2 text-[#454D32]">
+
+            <span class="w-8 h-[1px] bg-[#454D32]/45"></span>
+
+            <span class="text-xs uppercase tracking-[0.26em] font-semibold">Nuestra Esencia</span>
+
+            <span class="w-8 h-[1px] bg-[#454D32]/45"></span>
+
+          </div>
+
+
+
+          <blockquote class="font-serif text-3xl sm:text-4xl md:text-5xl font-normal leading-tight text-[#454D32]">
+
+            Las bodas son emoción. <span class="italic font-medium underline decoration-[#E5D49B] decoration-2 underline-offset-8">Las marcas que las hacen posibles también.</span> 
+
+          </blockquote>
+
+
+
+          <p class="text-sm sm:text-base md:text-lg text-[#454D32]/85 font-light max-w-2xl mx-auto leading-relaxed pt-2">
+
+            Detrás de cada boda hay profesionales que ponen mucho más que un servicio: talento, dedicación y una forma única de hacer las cosas. 
+
+En Stelari Brand somos el equipo que trabaja para que todo ese valor se vea en tu marca. Unimos creatividad, estética y comunicación para construir marcas que conectan con las parejas y dejan huella mucho antes del gran día.
+
+
+
+          </p>
+
+        </div>
+
+
+
+        <!-- 3 Pilares Diferenciales -->
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mt-16">
+
+
+
+          <!-- Pilar 1 -->
+
+          <div class="p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] transition-all duration-300 shadow-sm reveal">
+
+            <div class="w-11 h-11 rounded-xl bg-[#454D32] flex items-center justify-center text-[#E5D49B] mb-6">
+
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+
+              </svg>
+
+            </div>
+
+            <h3 class="font-serif text-2xl text-[#454D32] mb-3">Entendemos tu mundo</h3>
+
+            <p class="text-sm text-[#454D32]/80 font-light leading-relaxed">
+
+              Conocemos el sector, sus tiempos, sus tendencias y lo que buscan las parejas. Hablamos tu mismo idioma para crear estrategias con sentido.
+
+            </p>
+
+          </div>
+
+
+
+          <!-- Pilar 2 -->
+
+          <div class="p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] transition-all duration-300 shadow-sm reveal">
+
+            <div class="w-11 h-11 rounded-xl bg-[#454D32] flex items-center justify-center text-[#E5D49B] mb-6">
+
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+
+              </svg>
+
+            </div>
+
+            <h3 class="font-serif text-2xl text-[#454D32] mb-3">Contamos tu historia</h3>
+
+            <p class="text-sm text-[#454D32]/80 font-light leading-relaxed">
+
+              Cada marca tiene algo que la hace especial. Lo descubrimos y lo transformamos en una identidad, una estética y una comunicación reconocibles. 
+
+            </p>
+
+          </div>
+
+
+
+          <!-- Pilar 3 -->
+
+          <div class="p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] transition-all duration-300 shadow-sm reveal">
+
+            <div class="w-11 h-11 rounded-xl bg-[#454D32] flex items-center justify-center text-[#E5D49B] mb-6">
+
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+
+              </svg>
+
+            </div>
+
+            <h3 class="font-serif text-2xl text-[#454D32] mb-3">Hacemos que te encuentren</h3>
+
+            <p class="text-sm text-[#454D32]/80 font-light leading-relaxed">
+
+              Trabajamos para que tu marca gane visibilidad, atraiga a las parejas adecuadas y se traduzca en más consultas y más bodas reservadas.
+
+            </p>
+
+          </div>
+
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="servicios" class="py-20 md:py-28 relative">
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+
+
+
+        <!-- Cabecera de Sección -->
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+
+          <div class="space-y-3 max-w-2xl">
+
+            <div class="inline-flex items-center gap-2 text-[#454D32]">
+
+              <svg class="w-3.5 h-3.5 text-[#454D32]" viewBox="0 0 24 24" fill="currentColor">
+
+                <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+
+              </svg>
+
+              <span class="text-xs uppercase tracking-[0.25em] font-semibold">Tu equipo de marketing</span>
+
+            </div>
+
+            <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-[#454D32] font-normal">
+
+              Todo lo que tu marca necesita, <span class="italic">en un solo equipo</span>
+
+            </h2>
+
+          </div>
+
+
+
+          <!-- Filtros Interactivos de Categoría -->
+
+          <div class="flex flex-wrap gap-2" id="service-filters">
+
+            <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-[#454D32] text-[#E9E9DA] transition-all">
+
+              Todos (10)
+
+            </button>
+
+            <button data-filter="marca" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-[#F3F3E8] text-[#454D32] border border-[#454D32]/20 hover:border-[#454D32] transition-all">
+
+              Marca & Web
+
+            </button>
+
+            <button data-filter="crecimiento" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-[#F3F3E8] text-[#454D32] border border-[#454D32]/20 hover:border-[#454D32] transition-all">
+
+              Crecimiento & Ads
+
+            </button>
+
+            <button data-filter="contenido" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-[#F3F3E8] text-[#454D32] border border-[#454D32]/20 hover:border-[#454D32] transition-all">
+
+              Contenido & Eventos
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- Cuadrícula de los 10 Servicios Principales -->
+
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+
+
+
+          <!-- Servicio 1: Branding e identidad de marca -->
+
+          <article data-category="marca" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">01</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Identidad</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Branding e identidad de marca
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Construimos identidades con personalidad, desde el concepto y la dirección visual hasta cada detalle que da forma a tu marca. Una imagen coherente, reconocible y fiel a lo que te hace diferente.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Branding e identidad de marca')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 2: Estrategia y crecimiento de marca -->
+
+          <article data-category="crecimiento" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">02</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Estrategia</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Estrategia y crecimiento de marca
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Analizamos tu proyecto y diseñamos estrategias para reforzar tu posicionamiento, conectar con las parejas adecuadas e impulsar el crecimiento de tu marca.                      </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Estrategia y crecimiento de marca')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 3: Web y ecommerce -->
+
+          <article data-category="marca" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">03</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Web & UX</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Web y ecommerce
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Diseñamos y gestionamos webs y tiendas online que reflejan la esencia de tu marca, cuidan cada detalle y funcionan de verdad: conectan con las parejas y las convierten en consultas.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Web y ecommerce')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 4: Creación y gestión de redes sociales -->
+
+          <article data-category="contenido" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">04</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Social Media</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Creación y gestión de redes sociales
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Creamos y gestionamos tus redes sociales con contenido auténtico y cuidado, que refleja la esencia de tu marca y transmite el valor de tu trabajo.
+
+
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Creación y gestión de redes sociales')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 5: Publicidad online -->
+
+          <article data-category="crecimiento" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">05</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Paid Media</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Publicidad online
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Diseñamos campañas publicitarias en Meta Ads y Google Ads para dar visibilidad a tu marca, llegar a las parejas adecuadas y atraer nuevos clientes interesados en tus servicios.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Publicidad online')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 6: Posicionamiento SEO y GEO -->
+
+          <article data-category="crecimiento" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">06</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Visibilidad</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Posicionamiento SEO y GEO
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Optimizamos tu web y presencia digital para mejorar tu visibilidad en Google y en los nuevos buscadores con inteligencia artificial, acercando tu marca a las parejas que buscan tus servicios.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Posicionamiento SEO y GEO')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 7: Fotografía, vídeo y producción audiovisual -->
+
+          <article data-category="contenido" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">07</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Audiovisual</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Fotografía, vídeo y producción audiovisual
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Creamos contenido visual que transmite la esencia de tu marca. Fotografía, vídeo y producciones audiovisuales cuidadas al detalle para mostrar tu trabajo, contar tu historia y conectar con las parejas.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Fotografía, vídeo y producción audiovisual')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 8: Colaboraciones y medios -->
+
+          <article data-category="contenido" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">08</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">PR & Talento</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Colaboraciones y medios
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Hacemos que tu marca llegue más lejos a través de creadoras de contenido, novias referentes y medios del sector que comparten y dan voz a tu trabajo. 
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Colaboraciones y medios')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 9: Organización de eventos -->
+
+          <article data-category="contenido" class="service-card group p-7 sm:p-8 rounded-2xl bg-[#F3F3E8] border border-[#454D32]/15 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-editorial">
+
+            <div>
+
+              <div class="flex items-center justify-between mb-6">
+
+                <span class="font-serif text-lg italic text-[#454D32]/60 group-hover:text-[#E5D49B]">09</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#E5D49B]/40 text-[#454D32] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Experiencias</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] mb-3 transition-colors">
+
+                Organización de eventos
+
+              </h3>
+
+              <p class="text-sm text-[#454D32]/80 group-hover:text-[#E9E9DA]/80 font-light leading-relaxed transition-colors">
+
+                Creamos eventos a medida que reflejan la personalidad de tu marca. Diseñamos, planificamos y coordinamos todo, de principio a fin.
+
+              </p>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#454D32]/10 group-hover:border-[#E9E9DA]/15 flex items-center justify-between">
+
+              <button type="button" onclick="selectServiceForContact('Organización de eventos')" class="text-xs uppercase tracking-[0.16em] font-semibold text-[#454D32] group-hover:text-[#E5D49B] inline-flex items-center gap-2">
+
+                <span>Solicitar propuesta</span>
+
+                <span>→</span>
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- Servicio 10: Tu departamento de marketing -->
+
+          <article data-category="marca" class="service-card md:col-span-2 lg:col-span-3 group p-7 sm:p-9 rounded-2xl bg-[#E5D49B]/25 border border-[#454D32]/25 hover:border-[#454D32] hover:bg-[#454D32] transition-all duration-300 flex flex-col lg:flex-row lg:items-center justify-between gap-6 shadow-sm hover:shadow-editorial">
+
+            <div class="space-y-2.5 max-w-3xl">
+
+              <div class="flex items-center gap-3">
+
+                <span class="font-serif text-lg italic text-[#454D32]/70 group-hover:text-[#E5D49B]">10</span>
+
+                <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-[#454D32] text-[#E9E9DA] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] font-medium">Acompañamiento 1:1</span>
+
+              </div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-[#454D32] group-hover:text-[#E9E9DA] transition-colors">
+
+                Tu departamento de marketing
+
+              </h3>
+
+              <p class="text-sm sm:text-base text-[#454D32]/85 group-hover:text-[#E9E9DA]/85 font-light leading-relaxed transition-colors">
+
+                Todo tu marketing en las mismas manos: marca, web, redes, publicidad y mucho más, con un equipo que trabaja contigo como parte del tuyo.
+
+              </p>
+
+            </div>
+
+            <div class="shrink-0">
+
+              <button type="button" onclick="selectServiceForContact('Tu departamento de marketing')" class="w-full lg:w-auto px-7 py-3.5 rounded-full bg-[#454D32] text-[#E9E9DA] group-hover:bg-[#E5D49B] group-hover:text-[#454D32] text-xs uppercase tracking-[0.16em] font-semibold transition-all">
+
+                Solicitar propuesta →
+
+              </button>
+
+            </div>
+
+          </article>
+
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+    
+
+    <section id="contacto" class="py-20 md:py-28 relative">
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+
+
+
+          <!-- Información Editorial de Contacto -->
+
+          <div class="lg:col-span-5 space-y-6 reveal">
+
+            <div class="inline-flex items-center gap-2 text-[#454D32]">
+
+              <svg class="w-3.5 h-3.5 text-[#454D32]" viewBox="0 0 24 24" fill="currentColor">
+
+                <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+
+              </svg>
+
+              <span class="text-xs uppercase tracking-[0.25em] font-semibold">Hablemos de tu marca</span>
+
+            </div>
+
+
+
+            <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-[#454D32] font-normal leading-tight">
+
+              Una buena estrategia empieza por <span class="italic">escuchar</span>.
+
+            </h2>
+
+
+
+            <p class="text-sm sm:text-base text-[#454D32]/80 font-light leading-relaxed">
+
+              Cuéntanos qué haces, qué necesitas y hacia dónde quieres llevar tu marca. Estudiaremos tu proyecto y te prepararemos una propuesta a tu medida, sin compromiso.
+
+            </p>
+
+
+
+            <!-- Tarjeta de Compromiso -->
+
+            <div class="p-6 rounded-2xl bg-[#454D32] text-[#E9E9DA] space-y-4 border border-[#E5D49B]/30">
+
+              <div class="flex items-center gap-3">
+
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5D49B]"></span>
+
+                <span class="text-xs uppercase tracking-[0.2em] text-[#E5D49B] font-medium">Tu marca en buenas manos</span>
+
+              </div>
+
+              <p class="font-serif text-xl italic text-[#E9E9DA]">
+
+                "Tú te ocupas de las bodas. Nosotros, de que te encuentren."
+
+              </p>
+
+              <div class="pt-2 border-t border-[#E9E9DA]/15 text-xs text-[#E9E9DA]/75 space-y-1">
+
+                <p><strong class="text-[#E5D49B] font-medium">Respuesta estimada:</strong> En menos de 24 horas laborables</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- Formulario Interactivo -->
+
+          <div class="lg:col-span-7 reveal">
+
+            <div class="p-7 sm:p-10 rounded-3xl bg-[#F3F3E8] border border-[#454D32]/15 shadow-editorial">
+
+
+
+              <form id="contact-form" class="space-y-5" novalidate>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+                  <!-- Nombre -->
+
+                  <div>
+
+                    <label for="nombre" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                      Tu Nombre *
+
+                    </label>
+
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej. Elena Martínez"
+
+                      class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] placeholder-[#454D32]/45 focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all" />
+
+                  </div>
+
+
+
+                  <!-- Nombre de la Empresa -->
+
+                  <div>
+
+                    <label for="marca" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                      Nombre de la Empresa *
+
+                    </label>
+
+                    <input type="text" id="marca" name="marca" required placeholder="Ej. Hacienda Los Olivos / Atelier Floral"
+
+                      class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] placeholder-[#454D32]/45 focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all" />
+
+                  </div>
+
+                </div>
+
+
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+                  <!-- Email -->
+
+                  <div>
+
+                    <label for="email" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                      Correo Electrónico *
+
+                    </label>
+
+                    <input type="email" id="email" name="email" required placeholder="hola@tumarca.com"
+
+                      class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] placeholder-[#454D32]/45 focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all" />
+
+                  </div>
+
+
+
+                  <!-- Tipo de Proveedor -->
+
+                  <div>
+
+                    <label for="categoria" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                      Sector / Tipo de Proveedor *
+
+                    </label>
+
+                    <select id="categoria" name="categoria"
+
+                      class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all">
+
+                      <option value="Wedding Planner">Wedding Planner / Organización</option>
+
+                      <option value="Hacienda / Catering">Hacienda, Espacio o Catering</option>
+
+                      <option value="Fotografía o Vídeo">Fotografía o Vídeo</option>
+
+                      <option value="Diseño Floral o Decoración">Floristería, Decoración o Papelería</option>
+
+                      <option value="Moda / Accesorios"> Diseñadores o Joyería</option>
+
+                      <option value="Otros">Otros</option>
+
+                    </select>
+
+                  </div>
+
+                </div>
+
+
+
+                <!-- Servicio Principal de Interés -->
+
+                <div>
+
+                  <label for="servicio" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                    Servicio Principal de Interés
+
+                  </label>
+
+                  <select id="servicio" name="servicio"
+
+                    class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all">
+
+                    <option value="Branding e identidad de marca">Branding e identidad de marca</option>
+
+                    <option value="Estrategia y crecimiento de marca">Estrategia y crecimiento de marca</option>
+
+                    <option value="Web y ecommerce">Web y ecommerce</option>
+
+                    <option value="Diseño y desarrollo de páginas web">Diseño y desarrollo de páginas web</option>
+
+                    <option value="Creación y gestión de redes sociales">Creación y gestión de redes sociales</option>
+
+                    <option value="Publicidad online">Publicidad online</option>
+
+                    <option value="Posicionamiento SEO y GEO">Posicionamiento SEO y GEO</option>
+
+                    <option value="Fotografía, vídeo y producción audiovisual">Fotografía, vídeo y producción audiovisual</option>
+
+                    <option value="Colaboraciones y medios">Colaboraciones y medios</option>
+
+                    <option value="Organización de eventos">Organización de eventos</option>
+
+                    <option value="Departamento de marketing">Departamento de marketing (Recomendado)</option>
+
+                  </select>
+
+                </div>
+
+
+
+                <!-- Mensaje -->
+
+                <div>
+
+                  <label for="mensaje" class="block text-xs uppercase tracking-[0.14em] font-semibold text-[#454D32] mb-2">
+
+                    Cuéntanos sobre tus objetivos *
+
+                  </label>
+
+                  <textarea id="mensaje" name="mensaje" rows="4" required placeholder="¿En qué momento se encuentra tu marca y qué te gustaría lograr en los próximos meses?"
+
+                    class="w-full px-4 py-3.5 rounded-xl bg-[#E9E9DA] border border-[#454D32]/20 text-sm text-[#454D32] placeholder-[#454D32]/45 focus:outline-none focus:border-[#454D32] focus:ring-1 focus:ring-[#454D32] transition-all"></textarea>
+
+                </div>
+
+
+
+                <!-- Mensaje de Error / Validación -->
+
+                <div id="form-error" class="hidden p-3.5 rounded-xl bg-red-900/10 border border-red-900/30 text-xs text-red-950 font-medium" role="alert">
+
+                  Por favor, completa todos los campos obligatorios marcados con (*) y verifica tu correo electrónico.
+
+                </div>
+
+
+
+                <!-- Botón Enviar -->
+
+                <button type="submit" class="m-submit w-full py-4 px-8 rounded-full bg-[#454D32] text-[#E9E9DA] text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#363D27] transition-all duration-300 shadow-editorial flex items-center justify-center gap-3">
+
+                  <span>Solicitar Diagnóstico Gratuito</span>
+
+                  <svg class="w-4 h-4 text-[#E5D49B]" viewBox="0 0 24 24" fill="currentColor">
+
+                    <path d="M12 2L13.8 10.2L22 12L13.8 13.8L12 22L10.2 13.8L2 12L10.2 10.2L12 2Z"/>
+
+                  </svg>
+
+                </button>
+
+              </form>
+
+
+
+              <!-- Estado de Confirmación tras enviar el formulario -->
+
+              <div id="form-success" class="hidden text-center py-10 space-y-5">
+
+                <div class="w-16 h-16 rounded-full bg-[#454D32] text-[#E5D49B] mx-auto flex items-center justify-center shadow-md">
+
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+
+                  </svg>
+
+                </div>
+
+                <h3 class="font-serif text-3xl text-[#454D32]">¡Solicitud recibida con éxito!</h3>
+
+                <p class="text-sm text-[#454D32]/80 max-w-md mx-auto leading-relaxed">
+
+                  Gracias por confiar en <strong class="text-[#454D32]">Stelari Brand</strong>. Hemos recibido los detalles de tu marca y nos pondremos en contacto contigo muy pronto.
+
+                </p>
+
+                <button type="button" id="reset-form-btn" class="px-6 py-2.5 rounded-full border border-[#454D32]/30 text-xs uppercase tracking-[0.16em] text-[#454D32] hover:bg-[#454D32] hover:text-[#E9E9DA] transition-all">
+
+                  Enviar otra consulta
+
+                </button>
+
+              </div>
+
+
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="bg-[#454D32] text-[#E9E9DA] pt-16 pb-10 border-t border-[#E5D49B]/25">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[#E9E9DA]/15">
+
+
+
+        <!-- Marca e Identidad -->
+
+        <div class="md:col-span-5 space-y-5">
+
+          <div class="flex items-center gap-3.5">
+
+            <div class="w-12 h-12 rounded-xl bg-[#E9E9DA] overflow-hidden flex items-center justify-center">
+              <img src="data:image/webp;base64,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" alt="Logo Stelari Brand" class="w-full h-full object-cover" />
+            </div>
+
+            <div>
+
+              <span class="font-serif text-2xl tracking-[0.16em] text-[#E9E9DA] uppercase block leading-none">Stelari</span>
+
+              <span class="text-[10px] tracking-[0.34em] text-[#E5D49B] uppercase mt-1 block">Brand</span>
+
+            </div>
+
+          </div>
+
+          <p class="text-sm text-[#E9E9DA]/75 font-light max-w-sm leading-relaxed">
+
+            Agencia de marketing especializada en el sector de bodas. Cuidamos tu marca como si fuera nuestra.
+
+          </p>
+
+        </div>
+
+
+
+        <!-- Enlaces Rápidos -->
+
+        <div class="md:col-span-3 space-y-4">
+
+          <h4 class="text-xs uppercase tracking-[0.22em] text-[#E5D49B] font-semibold">Navegación</h4>
+
+          <ul class="space-y-2.5 text-sm text-[#E9E9DA]/80 font-light">
+
+            <li><a href="#inicio" class="hover:text-[#E5D49B] transition-colors">Inicio</a></li>
+
+            <li><a href="#esencia" class="hover:text-[#E5D49B] transition-colors">Nuestra Esencia</a></li>
+
+            <li><a href="#servicios" class="hover:text-[#E5D49B] transition-colors">Servicios</a></li>
+
+            <li><a href="#contacto" class="hover:text-[#E5D49B] transition-colors">Diagnóstico Gratuito</a></li>
+
+          </ul>
+
+        </div>
+
+
+        <!-- Contacto y redes sociales -->
+        <div class="md:col-span-4 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-[#E5D49B] font-semibold">Contacto</h4>
+          <div class="space-y-3 text-sm text-[#E9E9DA]/80 font-light">
+            <a href="tel:+34615131589" class="flex items-center gap-3 hover:text-[#E5D49B] transition-colors">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.28a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z"/></svg>
+              <span>615 13 15 89</span>
+            </a>
+            <a href="mailto:info@stelaribrand.com" class="flex items-center gap-3 hover:text-[#E5D49B] transition-colors">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <span>info@stelaribrand.com</span>
+            </a>
+          </div>
+          <div class="pt-2">
+            <h4 class="text-xs uppercase tracking-[0.22em] text-[#E5D49B] font-semibold mb-3">Síguenos</h4>
+            <div class="flex items-center gap-4">
+              <a href="https://www.linkedin.com/in/stelari-brand-11a53a407/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Stelari Brand" class="text-[#E9E9DA]/80 hover:text-[#E5D49B] transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.44c.98 0 1.79-.77 1.79-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/stelaribrand/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Stelari Brand" class="text-[#E9E9DA]/80 hover:text-[#E5D49B] transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://www.tiktok.com/@stelaribrand" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Stelari Brand" class="text-[#E9E9DA]/80 hover:text-[#E5D49B] transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.54v13.67a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 1 1 2.9-2.9V12.1a6.43 6.43 0 1 0 3.54 5.74V10.9a8.36 8.36 0 0 0 4.9 1.58V8.94a4.85 4.85 0 0 1-1.13-.13Z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E9E9DA]/65">
+
+        <p>© <span id="current-year"></span> Stelari Brand. Todos los derechos reservados.</p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+        } else {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+      }
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) {
+            toggleMobileMenu();
+          }
+        });
+      });
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const serviceCards = document.querySelectorAll('.service-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-[#454D32]', 'text-[#E9E9DA]');
+            b.classList.add('bg-[#F3F3E8]', 'text-[#454D32]', 'border', 'border-[#454D32]/20');
+          });
+          btn.classList.remove('bg-[#F3F3E8]', 'text-[#454D32]', 'border', 'border-[#454D32]/20');
+          btn.classList.add('bg-[#454D32]', 'text-[#E9E9DA]');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          serviceCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filterValue === 'all' || category === filterValue) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      const contactForm = document.getElementById('contact-form');
+      const formError = document.getElementById('form-error');
+      const formSuccess = document.getElementById('form-success');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const nombre = document.getElementById('nombre').value.trim();
+          const marca = document.getElementById('marca').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const mensaje = document.getElementById('mensaje').value.trim();
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          const submitButton = contactForm.querySelector('button[type="submit"]');
+          const submitLabel = submitButton.querySelector('span');
+          const originalLabel = submitLabel.textContent;
+
+          if (!nombre || !marca || !email || !emailRegex.test(email) || !mensaje) {
+            formError.textContent = 'Por favor, completa todos los campos obligatorios marcados con (*) y verifica tu correo electrónico.';
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          formError.classList.add('hidden');
+          submitButton.disabled = true;
+          submitLabel.textContent = 'Enviando solicitud...';
+
+          try {
+            const formData = new FormData(contactForm);
+            const payload = Object.fromEntries(formData.entries());
+            payload.access_key = 'bf881ba4-b638-4aa2-9613-d15ec84067c1';
+            payload.subject = 'Nueva solicitud de diagnóstico — Stelari Brand';
+            payload.from_name = 'Web Stelari Brand';
+
+            // Si el servidor no responde en 20 s, cortamos y avisamos (evita esperas de minutos)
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 20000);
+
+            const response = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
+              body: JSON.stringify(payload),
+              signal: controller.signal
+            });
+            clearTimeout(timeoutId);
+
+            const result = await response.json();
+
+            if (result.success === true || result.success === 'true') {
+              contactForm.classList.add('hidden');
+              formSuccess.classList.remove('hidden');
+              contactForm.reset();
+            } else {
+              throw new Error(result.message || 'No se ha podido enviar la solicitud.');
+            }
+          } catch (error) {
+            formError.textContent = 'No hemos podido enviar tu solicitud. Inténtalo de nuevo en unos minutos o escríbenos directamente a info@stelaribrand.com.';
+            formError.classList.remove('hidden');
+            console.error('Error al enviar el formulario:', error);
+          } finally {
+            submitButton.disabled = false;
+            submitLabel.textContent = originalLabel;
+          }
+        });
+      }
+
+      if (resetFormBtn) {
+        resetFormBtn.addEventListener('click', () => {
+          contactForm.reset();
+          formSuccess.classList.add('hidden');
+          contactForm.classList.remove('hidden');
+        });
+      }
+    });
+
+    function selectServiceForContact(serviceName) {
+      const selectEl = document.getElementById('servicio');
+      const contactSection = document.getElementById('contacto');
+      
+      if (selectEl) {
+        for (let i = 0; i < selectEl.options.length; i++) {
+          if (selectEl.options[i].value === serviceName) {
+            selectEl.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+</body>
+</html>
